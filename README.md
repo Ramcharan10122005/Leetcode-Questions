@@ -26,6 +26,7 @@
 | [3546-equal-sum-grid-partition-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Matrix
@@ -65,6 +66,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1201-ugly-number-iii/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3783-mirror-distance-of-an-integer](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -103,6 +105,7 @@
 | [0605-can-place-flowers](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0605-can-place-flowers/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +120,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
