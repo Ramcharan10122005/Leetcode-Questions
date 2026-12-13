@@ -87,6 +87,7 @@
 | [0752-open-the-lock](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0752-open-the-lock/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
