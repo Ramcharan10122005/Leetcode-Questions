@@ -86,6 +86,7 @@
 | [0657-robot-return-to-origin](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0752-open-the-lock](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0752-open-the-lock/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
@@ -219,6 +220,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bidirectional Search
 | Problem Name | Difficulty |
