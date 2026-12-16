@@ -30,6 +30,7 @@
 | [3548-equal-sum-grid-partition-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Matrix
@@ -108,6 +109,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
