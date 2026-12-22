@@ -68,6 +68,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3488-closest-equal-element-queries](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 ## Math
@@ -105,6 +106,7 @@
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2839-check-if-strings-can-be-made-equal-with-operations-i/) | Easy |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
@@ -124,6 +126,7 @@
 | [0605-can-place-flowers](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0605-can-place-flowers/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -139,6 +142,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -265,4 +269,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
