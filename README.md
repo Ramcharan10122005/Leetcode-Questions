@@ -65,6 +65,7 @@
 | [0874-walking-robot-simulation](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0874-walking-robot-simulation/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [3488-closest-equal-element-queries](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3488-closest-equal-element-queries/) | Medium |
@@ -102,6 +103,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2839-check-if-strings-can-be-made-equal-with-operations-i/) | Easy |
@@ -116,6 +118,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
