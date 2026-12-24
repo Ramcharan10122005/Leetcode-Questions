@@ -76,6 +76,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0002-add-two-numbers/) | Medium |
+| [0319-bulb-switcher](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0319-bulb-switcher/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1201-ugly-number-iii/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
@@ -276,4 +277,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
