@@ -78,6 +78,7 @@
 | [0002-add-two-numbers](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0002-add-two-numbers/) | Medium |
 | [0319-bulb-switcher](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0319-bulb-switcher/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1201-ugly-number-iii/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -198,6 +199,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -235,11 +237,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0752-open-the-lock](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0752-open-the-lock/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
