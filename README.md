@@ -85,6 +85,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3783-mirror-distance-of-an-integer](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -96,6 +97,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +118,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
