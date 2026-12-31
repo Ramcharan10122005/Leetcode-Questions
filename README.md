@@ -298,4 +298,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/0319-bulb-switcher/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ramcharan10122005/Leetcode-Questions/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
